@@ -1,14 +1,16 @@
 <img src="assets/banner_yongyibay.png" alt="Isosurfaces of vorticity magnitude in a compressible Taylor-Green vortex, coloured by dilatation" width="100%">
 
-I lead applied AI and data science teams, and I do research at two ends of the field: the science of large language models (evaluation, RL fine-tuning, test-time scaling) and high-order numerical methods for PDEs on GPUs (structure-preserving operators, sparse iterative and direct solvers, matrix-free methods, CUDA kernels). PhD in Computational Aerospace Engineering (UIUC, 2019), five years in an NNSA exascale simulation center, then six years building and leading applied ML and AI in industry at Wells Fargo, USAA and NBCUniversal. Director of Data Science and ML at NBCUniversal; 4 granted US patents and 4 patents pending.
+### Experience
+
+NBCUniversal · Wells&nbsp;Fargo · USAA · NCSA · Los&nbsp;Alamos&nbsp;National&nbsp;Laboratory · Stanford&nbsp;AI&nbsp;Lab
 
 ### Research
 
 - **LLM and agentic AI science.** Exact results for when RL fine-tuning and extra sampling pay off: the pass@k single-crossing law between base and RL-tuned models ([code](https://github.com/bay-yearick-lab/passk-single-crossing-law)), the modal and correlation ceilings of test-time scaling ([arXiv:2606.28661](https://arxiv.org/abs/2606.28661), [code](https://github.com/bay-yearick-lab/sampling-ceilings)), and GRPO, Dr. GRPO and DAPO as operations on one group-standard-deviation identity ([arXiv:2607.00152](https://arxiv.org/abs/2607.00152), [code](https://github.com/bay-yearick-lab/grpo-standard-deviation-identity)).
-- **GPU-native sparse solvers.** Krylov solvers for cut-cell discretizations: polynomial-preserving aggregation keeps cut-cell conditioning within 3.7x (vs 1.8e11), so preconditioned CG converges in every stress case. 14 CUDA kernels.
-- **Structure-preserving discretizations.** Summation-by-parts operators on B-spline finite element spaces; mass, momentum and energy conserved to round-off; provably energy-stable wall closures.
-- **Matrix-free methods.** Batched 1D line kernels instead of assembled 3D operators: 16.8M unknowns in 1.98 s with 6.14 KB of operator data.
-- **Scientific ML.** Conditioning of PINNs and DeepONets, automated solver control, hybrid analytic and ML models, automated algorithm selection.
+- **GPU-native sparse solvers.** Krylov solvers for cut-cell discretizations: polynomial-preserving aggregation keeps cut-cell conditioning within 3.7x (vs 1.8e11), so preconditioned CG converges in every stress case. 14 CUDA kernels ([code](https://github.com/bay-yearick-lab/gpu-cutcell-navier-stokes)); parallel PETSc solver for 3D compressible flow ([code](https://github.com/bay-yearick-lab/petsc-bspline-compressible)).
+- **Mimetic discretizations of partial differential equations.** Summation-by-parts operators on B-spline finite element spaces; mass, momentum and energy conserved to round-off; provably energy-stable wall closures with 76 Lean-checked theorems ([code](https://github.com/bay-yearick-lab/energy-stable-sbp-closures)), closure search ([code](https://github.com/bay-yearick-lab/sbp-closure-optimizer)), periodic exponential B-splines ([code](https://github.com/bay-yearick-lab/high-order-periodic-bspline)) and energy-conserving cut cells ([code](https://github.com/bay-yearick-lab/energy-conserving-cutcell)).
+- **Matrix-free methods.** Batched 1D line kernels instead of assembled 3D operators: 16.8M unknowns in 1.98 s with 6.14 KB of operator data ([arXiv:2606.25148](https://arxiv.org/abs/2606.25148), [code](https://github.com/bay-yearick-lab/no-3d-matrices)).
+- **Scientific ML.** Conditioning of PINNs and DeepONets ([code](https://github.com/bay-yearick-lab/pinn-boundary-conditioning)), closed-form spline hyperparameter selection ([arXiv:2606.23575](https://arxiv.org/abs/2606.23575), [code](https://github.com/bay-yearick-lab/kore)), automated solver control, hybrid analytic and ML models, automated algorithm selection.
 
 ### Selected projects
 
