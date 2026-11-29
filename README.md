@@ -4,6 +4,10 @@
 
 NBCUniversal · Wells&nbsp;Fargo · USAA · NCSA · Los&nbsp;Alamos&nbsp;National&nbsp;Laboratory · Stanford&nbsp;AI&nbsp;Lab
 
+### Open source
+
+- **SciPy.** Fixed convergence of `scipy.integrate.solve_bvp` for complex-valued problems: the Newton line search measured complex steps with `np.dot` instead of the squared norm ([scipy/scipy#26900](https://github.com/scipy/scipy/pull/26900), merged for SciPy 2.0.0).
+
 ### Research
 
 - **LLM and agentic AI science.** Exact results for when RL fine-tuning and extra sampling pay off: the pass@k single-crossing law between base and RL-tuned models ([code](https://github.com/bay-yearick-lab/passk-single-crossing-law)), the modal and correlation ceilings of test-time scaling ([arXiv:2606.28661](https://arxiv.org/abs/2606.28661), [code](https://github.com/bay-yearick-lab/sampling-ceilings)), and GRPO, Dr. GRPO and DAPO as operations on one group-standard-deviation identity ([arXiv:2607.00152](https://arxiv.org/abs/2607.00152), [code](https://github.com/bay-yearick-lab/grpo-standard-deviation-identity)).
