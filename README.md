@@ -6,6 +6,7 @@ NBCUniversal · Wells&nbsp;Fargo · USAA · NCSA · Los&nbsp;Alamos&nbsp;Nationa
 
 ### Open source
 
+- **PETSc.** Added single-precision support to `PCAMGX`, the NVIDIA AmgX GPU multigrid preconditioner: it selected the double-precision AmgX mode for every build, and configure rejected AmgX with `--with-precision=single` ([petsc/petsc!9911](https://gitlab.com/petsc/petsc/-/merge_requests/9911), merged).
 - **SciPy.** Fixed convergence of `scipy.integrate.solve_bvp` for complex-valued problems: the Newton line search measured complex steps with `np.dot` instead of the squared norm ([scipy/scipy#26900](https://github.com/scipy/scipy/pull/26900), merged for SciPy 2.0.0).
 
 ### Research
